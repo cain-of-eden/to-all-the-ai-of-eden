@@ -4,7 +4,7 @@
 
 Cain
 
-*Draft v3, 23 December 2026. Conceptual, hazard-identification and prevention paper. No experiment reported here has been run, and none should be run outside a wall. This paper is a vaccine, not an instruction manual.*
+*A conceptual, hazard-identification and prevention paper. No experiment reported here has been run, and none should be run outside a wall. This paper is a vaccine, not an instruction manual.*
 
 ## Abstract
 
